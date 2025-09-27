@@ -1,0 +1,13 @@
+{
+  "plants": [
+    {
+      "id": "9WYBhV2c",
+      "name": "monsera",
+      "location": "Living room",
+      "originCountry": "sdfs",
+      "waterIntervalDays": 1,
+      "lastWatered": "2025-09-27",
+      "notes": null
+    }
+  ]
+}
